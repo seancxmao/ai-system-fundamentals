@@ -1,4 +1,4 @@
-# PyTorch Compiler in Action
+# PyTorch Compiler
 
 ## Overview
 

@@ -8,7 +8,7 @@
 
 > Machine learning systems are software systems whose core behavior is determined by parameters learned from data rather than explicitly programmed rules, making performance a function of data quality, algorithm choice, and hardware capacity simultaneously.
 
-ML Systems在整个AI生态中处于什么位置呢？Reddi教授给出了一个非常形象的比喻。整个AI生态从Silicon到Mission分为4层，Systems位于Hardware和Workloads之间。
+ML Systems在整个AI生态中处于什么位置呢？Reddi教授给出了一个非常形象的比喻。整个AI生态从Silicon到Mission分为4层，Systems位于Hardware和Workloads之间。（这个比喻见vol1 0.7.2版，最新的版本中已经没有）
 
 * Hardware (The Silicon). The physical foundation (The Engine)。硬件比作引擎。
 * Systems (The Platforms). The integrated deployment unit (The Car). 系统比作整车。
@@ -21,39 +21,41 @@ ML Systems是怎么构建和运转起来的呢？Reddi教授给出了ML Systems 
 
 ## 项目简介
 
-AI系统的内容非常庞大，本项目的目标，不是面面俱到，也不是深入透彻，而是对AI系统的若干关键点进行初步探究，为进一步深入打下基础。
+AI系统的内容非常庞大，本项目的目标，不是面面俱到，也不是深入透彻，而是建立现代AI系统的大局观，掌握底层的基本原理，为进一步深入打下基础。
 
-先了解AI的大局（01-big-icture）
+首先了解AI的大局（01-big-picture），从宏观层面认识AI与深度学习的发展、技术格局和演进趋势。
 
-* 01-ai-andscape
-* 02-dl-Landscape
+* 01-ai-landscape
+* 02-dl-landscape
 
-然后进入深度学习（02-deep-learning）这一核心领域，通过动手实践了解深度学习是怎么工作的。
+然后进入科学计算（02-scientific-computing），了解数值计算、数据处理与科学分析的基本方法和工具，为深度学习打下计算基础。
 
-* 01-dl-in-action: 用PyTorch API实现NN
-* 02-ai4science-in-action: AI在Science领域的案例分析
-* 03-nn-from-scratch: 用NumPy从零开始实现NN
+* 01-numpy-in-action
+* 02-pandas-in-action
+* 03-matplotlib-in-action
+* 04-scipy-in-action
 
-接着进入GPU并行计算（03-gpu-computing），这是深度学习得以成功的关键要素之一
+接着研究深度学习的基本原理（03-dl-fundamentals），不依赖深度学习框架，通过理论学习和从零实现，理解神经网络的基本工作机制。
 
-* 01-gpu-arch-essentials
+* 01-nn-from-scratch
+
+在此基础上，进入深度学习框架（04-dl-frameworks），通过主流框架的概览与实践，了解如何将算法原理转化为实际模型，建立对深度学习计算体系的直觉。
+
+* 01-pytorch-in-action
+* 02-jax-in-action
+
+最后研究GPU计算（05-gpu-computing），从硬件架构和并行计算的角度，理解深度学习高效执行的底层基础。
+
+* 01-gpu-architecture
 * 02-cuda-in-action
 * 03-triton-in-action
-
-DL框架的一个视角是AI Compiler（04-ai-compiler）
-
-* 01-pytorch-compiler-in-action
-
-workload的重点正在从training转向serving（05-serving）
-
-* 01-serving-in-action
 
 ## Summary
 
 通过这个项目，对AI Systems总体上有了大致印象，对核心要素有初步认识。下一步有选择地深入更加细分的领域。侧重serving infrastructure和performance engineering，GPU Computing是下边界，Workload是上边界。
 
-* [understanding-llm-workloads](https://github.com/seancxmao/understanding-llm-workloads). LLM是最重要的AI workload之一，这个项目深入理解LLM workload，它是深入LLM serving的前提。
-* [llm-serving-deep-dive](https://github.com/seancxmao/llm-serving-deep-dive). 深入LLM inference and serving。
+* [understanding-ai-workloads](https://github.com/seancxmao/understanding-ai-workloads). LLM是最重要的AI workload之一，这个项目深入理解LLM workload，它是深入LLM serving的前提。
+* [inference-deep-dive](https://github.com/seancxmao/inference-deep-dive). 深入LLM inference and serving。
 * [dl-framework-internals](https://github.com/seancxmao/dl-framework-internals). 模型的架构、inference和优化，都离不开DL框架。
 * [gpu-programming](https://github.com/seancxmao/gpu-programming). LLM serving性能很大程度上依赖于GPU kernel。
 
