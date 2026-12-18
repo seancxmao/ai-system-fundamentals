@@ -17,7 +17,9 @@ ML Systems在整个AI生态中处于什么位置呢？Reddi教授给出了一个
 
 ML Systems是怎么构建和运转起来的呢？Reddi教授给出了ML Systems stack. 硬件的前提，既是enabler也是constraints。框架对硬件提供了抽象，既方便开发模型，也针对硬件进行优化。模型需要经过训练，才能服务和运维。最终开发AI应用。
 
-<img src="images/mlsys-stack.png" width="320">
+<div align="center">
+    <img src="images/mlsys-stack.png" width="320">
+</div>
 
 ## 项目简介
 
