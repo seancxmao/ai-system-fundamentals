@@ -4,7 +4,7 @@
 
 现代AI的核心是深度学习，AI System本质上就是Machne Learning System。
 
-什么是Machne Learning System？Reddi教授在《ML Systems》一书中，给出了ML Systems的一个定义，这个定义将数据、算法和硬件视为三大要素，相辅相成。
+什么是Machne Learning System？Reddi教授在《Introduction to Machine Learning Systems》一书中，给出了ML Systems的一个定义，这个定义将数据、算法和硬件视为三大要素，相辅相成。
 
 > Machine learning systems are software systems whose core behavior is determined by parameters learned from data rather than explicitly programmed rules, making performance a function of data quality, algorithm choice, and hardware capacity simultaneously.
 
@@ -57,16 +57,20 @@ AI系统的内容非常庞大，本项目的目标，不是面面俱到，也不
 
 ## Summary
 
-通过这个项目，对AI Systems总体上有了大致印象，对核心要素有初步认识。下一步有选择地深入更加细分的领域。侧重serving infrastructure和performance engineering，GPU Computing是下边界，Workload是上边界。
+通过这个项目，建立对 AI Systems 整体技术版图的初步认识，理解从科学计算、深度学习算法与框架，到 GPU 计算的基础技术体系。在此基础上，进一步选择细分领域深入探索，重点聚焦 Inference Engineering，以 LLM Inference and Serving 为核心方向，并以 Performance Engineering 为主要关注点。
 
-* [understanding-ai-workloads](https://github.com/seancxmao/understanding-ai-workloads). LLM是最重要的AI workload之一，这个项目深入理解LLM workload，它是深入LLM serving的前提。
-* [inference-deep-dive](https://github.com/seancxmao/inference-deep-dive). 深入LLM inference and serving。
-* [dl-framework-internals](https://github.com/seancxmao/dl-framework-internals). 模型的架构、inference和优化，都离不开DL框架。
-* [gpu-programming](https://github.com/seancxmao/gpu-programming). LLM serving性能很大程度上依赖于GPU kernel。
+各项目之间形成相互关联的学习路径：
+
+* [understanding-ai-workloads](https://github.com/seancxmao/understanding-ai-workloads)：从计算任务出发，理解 AI Workloads 的特点与演进。LLM 是当前最重要的 AI Workloads 之一，对其计算特征的理解是深入 Inference and Serving 的前提。
+* [inference-deep-dive](https://github.com/seancxmao/inference-deep-dive)：聚焦 LLM Inference and Serving，深入研究推理引擎、Serving Runtime 与生产环境中的系统设计。
+* [dl-framework-internals](https://github.com/seancxmao/dl-framework-internals)：作为连接模型与底层执行的桥梁，深入理解深度学习框架的内部机制，以及模型执行、算子调度和计算优化。
+* [gpu-programming](https://github.com/seancxmao/gpu-programming)：向下探索 GPU 编程与 Kernel 实现，理解高性能计算的底层基础，为 Inference Performance Optimization 提供技术支撑。
+
+整体上，以 Workloads 为问题驱动，以 Inference 为核心领域，以 Performance Engineering 为关注重点，沿着 DL Framework Internals 向下连接 GPU Programming，逐步建立从上层计算任务到下层硬件执行的系统性认识。
 
 ## References
 
-**《ML Systems》**
+**《Introduction to Machine Learning Systems》**
 
 Introduction to Machine Learning Systems. Vijay Janapa Reddi. 2026.
 
@@ -74,6 +78,6 @@ Introduction to Machine Learning Systems. Vijay Janapa Reddi. 2026.
 
 AI Systems Performance Engineering: Optimizing Model Training and Inference Workloads with GPUs, CUDA, and PyTorch. Chris Fregly. 2025. O'Reilly.
 
-**《HOLLMSO》**
+**《Hands-On LLM Serving and Optimization》**
 
 Hands-On LLM Serving and Optimization: Hosting LLMs at Scale. Chi Wang and Peiheng Hu. 2026.
