@@ -30,12 +30,13 @@ AI系统的内容非常庞大，本项目的目标，不是面面俱到，也不
 * 01-ai-landscape
 * 02-dl-landscape
 
-然后进入科学计算（02-scientific-computing），了解数值计算、数据处理与科学分析的基本方法和工具，为深度学习打下计算基础。
+然后进入科学计算（02-scientific-computing），学习数值计算、数据处理、科学可视化与科学分析的基本方法和工具，并进一步了解传统机器学习的常用算法与实践，为深度学习打下计算与方法基础。
 
 * 01-numpy-in-action
 * 02-pandas-in-action
 * 03-matplotlib-in-action
 * 04-scipy-in-action
+* 05-sklearn-in-action
 
 接着研究深度学习的基本原理（03-dl-fundamentals），不依赖深度学习框架，通过理论学习和从零实现，理解神经网络的基本工作机制。
 
@@ -46,6 +47,7 @@ AI系统的内容非常庞大，本项目的目标，不是面面俱到，也不
 
 * 01-pytorch-in-action
 * 02-jax-in-action
+* 03-tensorflow-in-action
 
 最后研究GPU计算（05-gpu-computing），从硬件架构和并行计算的角度，理解深度学习高效执行的底层基础。
 
