@@ -46,8 +46,10 @@ AI系统的内容非常庞大，本项目的目标，不是面面俱到，也不
 在此基础上，进入深度学习框架（04-dl-frameworks），通过主流框架的概览与实践，了解如何将算法原理转化为实际模型，建立对深度学习计算体系的直觉。
 
 * 01-pytorch-in-action
-* 02-jax-in-action
-* 03-tensorflow-in-action
+* 02-pytorch-compiler
+* 03-jax-in-action
+* 04-tensorflow-in-action
+* 05-dl-on-mac
 
 最后研究GPU计算（05-gpu-computing），从硬件架构和并行计算的角度，理解深度学习高效执行的底层基础。
 

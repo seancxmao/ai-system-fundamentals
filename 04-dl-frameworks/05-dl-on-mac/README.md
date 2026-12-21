@@ -1,4 +1,9 @@
-# Apple Silicon, Metal
+# DL on Mac
+
+利用 Mac 作为本地深度学习开发平台：
+
+* PyTorch + MPS：利用 Apple Silicon GPU 加速。
+*  MLX：了解 Apple Silicon 上的新兴深度学习框架。
 
 Explore deep learning development on macOS, focusing on local GPU acceleration with PyTorch MPS and an introduction to Apple's MLX framework. The project provides practical overviews and hands-on examples rather than an in-depth study of framework internals.
 
